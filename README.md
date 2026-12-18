@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm IndigoTabby59 🌱
 
-<!--
-**IndigoTabby59/IndigoTabby59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · Simplifying complicated things
 
-Here are some ideas to get you started:
+I'm a build engineer. Curiosity-driven developer. Writing from Waterloo, ON.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 🧪 Exploring web performance
+- 📚 Learning Go and Perl
+
+## Toolbox
+
+- Julia, Go & Docker, R, C++ & Python, JavaScript
+
+## A few things about me
+
+- 📍 Based in Waterloo, ON
+- 💬 Ask me about CSS
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Greek and Russian
+
+## Interests
+
+- performance
+- self-hosting
+- self-hosting
